@@ -2,7 +2,7 @@
   "timezone": "Europe/Brussels",
   "events": [
     {
-      "uid": "dc6f40eb-8524-4dd2-aadd-c9a152bfdac7@dc6f.org",
+      "uid": "13cf36c4-5517-47ec-b4f6-62d65fa33c1c@13cf.org",
       "title": "CM: Management et stratégie",
       "date": "2026-09-14",
       "start": "14:30",
@@ -14,7 +14,7 @@
       "teacher": "Hermant Pierre & Callens Isabelle"
     },
     {
-      "uid": "913e0f80-5766-4998-9e43-b4db10d99964@913e.org",
+      "uid": "3ecab00d-0f44-447a-a429-46f74bbfdcab@3eca.org",
       "title": "CM: Econométrie",
       "date": "2026-09-15",
       "start": "10:45",
@@ -26,7 +26,7 @@
       "teacher": "Cours annulé"
     },
     {
-      "uid": "f270d029-5b63-464f-a48e-21e73ca37fd0@f270.org",
+      "uid": "da3c6667-fc54-423f-8bfd-fed308535aa5@da3c.org",
       "title": "CM: Théorie des organisations",
       "date": "2026-09-15",
       "start": "15:45",
@@ -38,7 +38,7 @@
       "teacher": "Dejean Karine"
     },
     {
-      "uid": "5b64b3ee-f279-4e90-a905-86540ef373d4@5b64.org",
+      "uid": "c1ccd4ac-5b9e-4219-829c-11f8c13b23db@c1cc.org",
       "title": "CM: Public policy seminar",
       "date": "2026-09-16",
       "start": "08:30",
@@ -50,7 +50,7 @@
       "teacher": "Grandjean Gilles & Latzer Hélène"
     },
     {
-      "uid": "3f22040e-c3e4-4ae4-868a-4b8394901721@3f22.org",
+      "uid": "93a1f446-de94-4d25-bf75-faa5ed8c0474@93a1.org",
       "title": "CM: Public policy seminar",
       "date": "2026-09-16",
       "start": "08:30",
@@ -62,7 +62,7 @@
       "teacher": "Grandjean Gilles & Latzer Hélène"
     },
     {
-      "uid": "da6d5a53-1915-4487-ad10-790541fd35de@da6d.org",
+      "uid": "c6cfc680-8977-4261-8af7-18c52a8fd3aa@c6cf.org",
       "title": "CM: Ethique et économie",
       "date": "2026-09-17",
       "start": "10:45",
@@ -74,7 +74,7 @@
       "teacher": "Vanderborght Yannick"
     },
     {
-      "uid": "1defe47d-6fea-4119-8152-8b9ec15398df@1def.org",
+      "uid": "9e8aaf6c-1483-4f8b-8480-c185d0ad4894@9e8a.org",
       "title": "CM: Econométrie",
       "date": "2026-09-17",
       "start": "13:30",
@@ -86,7 +86,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "48cf17f8-956f-44e9-97d6-66a50a319ee7@48cf.org",
+      "uid": "4387f617-e423-432c-86d8-128fa300edec@4387.org",
       "title": "CM: Gestion des opérations",
       "date": "2026-09-18",
       "start": "10:45",
@@ -98,7 +98,7 @@
       "teacher": "Laurier Wim"
     },
     {
-      "uid": "fae98f5b-24df-42a1-a66b-73b6b1e5a76b@fae9.org",
+      "uid": "b7105ef3-8954-4b88-b72b-457332084964@b710.org",
       "title": "CM: Management et stratégie",
       "date": "2026-09-21",
       "start": "14:30",
@@ -110,7 +110,7 @@
       "teacher": "Hermant Pierre & Callens Isabelle"
     },
     {
-      "uid": "fd3871da-5b15-439b-a342-3ec6646d40a4@fd38.org",
+      "uid": "b93d77ed-01af-4985-aa70-95e4e2af818f@b93d.org",
       "title": "CM: Econométrie",
       "date": "2026-09-22",
       "start": "10:45",
@@ -122,7 +122,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "06a77eb5-dc1f-4b9f-b222-7fb0a1ee9bd0@06a7.org",
+      "uid": "25fd098e-8eca-4fcb-a652-7745530a8caa@25fd.org",
       "title": "CM: Théorie des organisations",
       "date": "2026-09-22",
       "start": "15:45",
@@ -134,7 +134,7 @@
       "teacher": "Dejean Karine"
     },
     {
-      "uid": "0f27bf1a-f064-4ef6-ad75-4010477fdc4c@0f27.org",
+      "uid": "e7e35111-27bf-46a1-8ec1-a83b0d4899a6@e7e3.org",
       "title": "CM: Public policy seminar",
       "date": "2026-09-23",
       "start": "08:30",
@@ -146,7 +146,7 @@
       "teacher": "Grandjean Gilles & Latzer Hélène"
     },
     {
-      "uid": "ab13a1ba-e67f-48a2-a347-07dd0d649d3a@ab13.org",
+      "uid": "a50504ff-f1f8-49e5-b733-2a7e37ac89dd@a505.org",
       "title": "CM: Public policy seminar",
       "date": "2026-09-23",
       "start": "08:30",
@@ -158,7 +158,7 @@
       "teacher": "Grandjean Gilles & Latzer Hélène"
     },
     {
-      "uid": "ab8264de-d096-445d-bc9c-e0dfb71f0f19@ab82.org",
+      "uid": "1de3fd6e-7bd0-4504-97ee-e8e231eeb848@1de3.org",
       "title": "CM: Ethique et économie",
       "date": "2026-09-24",
       "start": "10:45",
@@ -170,7 +170,7 @@
       "teacher": "Vanderborght Yannick"
     },
     {
-      "uid": "230d335c-6527-4895-8d54-3ab9507ea1ed@230d.org",
+      "uid": "41dab9db-ec1c-4fd0-b89c-40def01279fd@41da.org",
       "title": "CM: Econométrie",
       "date": "2026-09-24",
       "start": "13:30",
@@ -182,7 +182,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "7f59dd75-3925-4a4a-8e96-c304b20901c8@7f59.org",
+      "uid": "3815a892-a1aa-4c69-b28c-aee44ba2d792@3815.org",
       "title": "CM: Gestion des opérations",
       "date": "2026-09-25",
       "start": "10:45",
@@ -194,7 +194,7 @@
       "teacher": "Laurier Wim"
     },
     {
-      "uid": "6bfff8f6-f6d7-4424-ae54-d5e2fdc5276d@6bff.org",
+      "uid": "40db5d48-1d23-491d-82ef-61766a485a13@40db.org",
       "title": "TP: Econométrie",
       "date": "2026-09-28",
       "start": "14:00",
@@ -206,7 +206,7 @@
       "teacher": "D'haegeleer Thaddée"
     },
     {
-      "uid": "b7fa1ea9-555c-45dd-94a5-dbd215b64458@b7fa.org",
+      "uid": "884e67ed-40ce-4267-b8f1-282e586ae937@884e.org",
       "title": "CM: Management et stratégie",
       "date": "2026-09-28",
       "start": "14:30",
@@ -218,7 +218,7 @@
       "teacher": "Hermant Pierre & Callens Isabelle"
     },
     {
-      "uid": "10ec6304-2fcf-4db4-a387-e9d259cd5f20@10ec.org",
+      "uid": "bbe7e113-60ce-4fd9-85e2-a46484642199@bbe7.org",
       "title": "TP: Econométrie",
       "date": "2026-09-29",
       "start": "08:30",
@@ -230,7 +230,7 @@
       "teacher": "D'haegeleer Thaddée"
     },
     {
-      "uid": "b93af64f-4a88-4237-84f9-c9ea1944a0f9@b93a.org",
+      "uid": "cdc58eae-d931-433e-a8b0-9159ef4f3bd7@cdc5.org",
       "title": "CM: Econométrie",
       "date": "2026-09-29",
       "start": "10:45",
@@ -242,7 +242,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "8e11d615-592a-42f4-8c55-05b06004cc11@8e11.org",
+      "uid": "d3522a38-2977-4774-a87b-7f4dbe24a6b1@d352.org",
       "title": "TP: Econométrie",
       "date": "2026-09-29",
       "start": "13:30",
@@ -254,7 +254,7 @@
       "teacher": "D'haegeleer Thaddée"
     },
     {
-      "uid": "56a06bbe-b180-4269-ad25-088d3fa0dfe1@56a0.org",
+      "uid": "cfeefcae-a55e-4bea-b33e-4578da54170f@cfee.org",
       "title": "CM: Théorie des organisations",
       "date": "2026-09-29",
       "start": "15:45",
@@ -266,7 +266,7 @@
       "teacher": "Dejean Karine"
     },
     {
-      "uid": "0b02a69e-f1d7-4482-b26c-9270f5def208@0b02.org",
+      "uid": "d7496081-5da5-437b-a802-63fd18dbc289@d749.org",
       "title": "CM: Public policy seminar",
       "date": "2026-09-30",
       "start": "08:30",
@@ -278,7 +278,7 @@
       "teacher": "Latzer Hélène & Grandjean Gilles"
     },
     {
-      "uid": "334486dd-4ace-4961-8e14-11a3f3297177@3344.org",
+      "uid": "75f4eda8-ba4f-4215-9be3-033a74e6e568@75f4.org",
       "title": "CM: Public policy seminar",
       "date": "2026-09-30",
       "start": "08:30",
@@ -290,7 +290,7 @@
       "teacher": "Latzer Hélène & Grandjean Gilles"
     },
     {
-      "uid": "ccd7d6d3-67fb-4ad1-be89-ef88f2f3a0ad@ccd7.org",
+      "uid": "9698bb04-acdc-4762-a715-5cd2d122c7e7@9698.org",
       "title": "TP: Gestion des opérations",
       "date": "2026-09-30",
       "start": "08:30",
@@ -302,7 +302,7 @@
       "teacher": "Polet Louis"
     },
     {
-      "uid": "3de2dea0-37f7-4704-ab41-adf7816b2831@3de2.org",
+      "uid": "2f0c1840-a4ae-4f55-bae2-3b9df9666586@2f0c.org",
       "title": "TP: Gestion des opérations",
       "date": "2026-09-30",
       "start": "13:30",
@@ -314,7 +314,7 @@
       "teacher": "Polet Louis"
     },
     {
-      "uid": "e880b6fb-cf93-4c8a-b05d-a033ab0f909f@e880.org",
+      "uid": "e8e91efb-738a-4eb8-b3ee-26ab15d84ae6@e8e9.org",
       "title": "CM: Ethique et économie",
       "date": "2026-10-01",
       "start": "10:45",
@@ -326,7 +326,7 @@
       "teacher": "Vanderborght Yannick"
     },
     {
-      "uid": "dc2c1c0a-e6fd-4ea1-824d-bcf5cc7b4327@dc2c.org",
+      "uid": "770db0d6-19cf-4f45-adb2-713bf518b6fd@770d.org",
       "title": "CM: Econométrie",
       "date": "2026-10-01",
       "start": "13:30",
@@ -338,7 +338,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "43db8afc-78af-4f09-9e0a-ac03188cf6fc@43db.org",
+      "uid": "93fb0c1e-51ba-4fd8-b5b0-9eec79c41ff6@93fb.org",
       "title": "CM: Gestion des opérations",
       "date": "2026-10-02",
       "start": "10:45",
@@ -350,7 +350,7 @@
       "teacher": "Laurier Wim"
     },
     {
-      "uid": "1d94c0c3-72a0-49fd-9dfa-9f8edb5175e0@1d94.org",
+      "uid": "dbbb9f95-7d92-47d8-ab36-d3f1715035d6@dbbb.org",
       "title": "CM: Management et stratégie",
       "date": "2026-10-05",
       "start": "14:30",
@@ -362,7 +362,7 @@
       "teacher": "Hermant Pierre & Callens Isabelle"
     },
     {
-      "uid": "f12e90e1-55a3-4d9f-b4e3-cc38c0e1d721@f12e.org",
+      "uid": "9e62567c-1c90-4a89-8960-814538ad4311@9e62.org",
       "title": "CM: Econométrie",
       "date": "2026-10-06",
       "start": "10:45",
@@ -374,7 +374,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "a1da992c-9625-4f00-832d-9509e467bf67@a1da.org",
+      "uid": "d7390c48-ed30-4f55-b438-9f15a71c0d5d@d739.org",
       "title": "CM: Théorie des organisations",
       "date": "2026-10-06",
       "start": "15:45",
@@ -386,7 +386,7 @@
       "teacher": "Dejean Karine"
     },
     {
-      "uid": "d75157e6-52e2-421d-bd5e-9df91b7ea035@d751.org",
+      "uid": "8dcfe689-11ba-48bf-91bd-87f87e2fcabe@8dcf.org",
       "title": "CM: Public policy seminar",
       "date": "2026-10-07",
       "start": "08:30",
@@ -398,7 +398,7 @@
       "teacher": "Grandjean Gilles & Latzer Hélène"
     },
     {
-      "uid": "f713ccf8-41fe-46ae-9a7d-7eb2c037c30b@f713.org",
+      "uid": "afc30490-44fa-457c-a667-a2a28602971b@afc3.org",
       "title": "CM: Public policy seminar",
       "date": "2026-10-07",
       "start": "08:30",
@@ -410,7 +410,7 @@
       "teacher": "Grandjean Gilles & Latzer Hélène"
     },
     {
-      "uid": "af3c798e-60d0-43c8-9b46-45f8821459db@af3c.org",
+      "uid": "145c8fe3-c4a7-472f-be2d-11a48194af04@145c.org",
       "title": "CM: Ethique et économie",
       "date": "2026-10-08",
       "start": "10:45",
@@ -422,7 +422,7 @@
       "teacher": "Vanderborght Yannick"
     },
     {
-      "uid": "1d38f1ab-6067-4aee-816a-640ec5070c74@1d38.org",
+      "uid": "e7ec4c2f-c35e-4932-aefc-ef19f28a9d43@e7ec.org",
       "title": "CM: Econométrie",
       "date": "2026-10-08",
       "start": "13:30",
@@ -434,7 +434,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "8c257221-04f4-4fd6-86a8-46731b142e90@8c25.org",
+      "uid": "29bc4d2c-ea26-4aa4-8726-f4e5f116521a@29bc.org",
       "title": "TP: Econométrie",
       "date": "2026-10-12",
       "start": "14:00",
@@ -446,7 +446,7 @@
       "teacher": "D'haegeleer Thaddée"
     },
     {
-      "uid": "7a64b0fd-af7f-4eb8-b689-759f41642303@7a64.org",
+      "uid": "107f56ec-92d0-4921-81ca-3aba44491e30@107f.org",
       "title": "CM: Management et stratégie",
       "date": "2026-10-12",
       "start": "14:30",
@@ -458,7 +458,7 @@
       "teacher": "Hermant Pierre & Callens Isabelle"
     },
     {
-      "uid": "cc770e8a-e721-4e64-b69b-40e79e66ead9@cc77.org",
+      "uid": "516a3404-f56b-4f30-b0a9-8ddb2449abd8@516a.org",
       "title": "TP: Econométrie",
       "date": "2026-10-13",
       "start": "08:30",
@@ -470,7 +470,7 @@
       "teacher": "D'haegeleer Thaddée"
     },
     {
-      "uid": "80f2243a-bf86-4948-b39c-b6ecb3b39cb7@80f2.org",
+      "uid": "d68058b1-4dfe-4584-8e3e-72f95b4fd5cd@d680.org",
       "title": "CM: Econométrie",
       "date": "2026-10-13",
       "start": "10:45",
@@ -482,7 +482,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "5e010f44-176f-455b-8f9c-b47d99440d7f@5e01.org",
+      "uid": "a23197f3-4955-4b22-8440-e12bb6b355f0@a231.org",
       "title": "TP: Econométrie",
       "date": "2026-10-13",
       "start": "13:30",
@@ -494,7 +494,7 @@
       "teacher": "D'haegeleer Thaddée"
     },
     {
-      "uid": "0f79f1a1-465f-4be7-8716-7d5052f67309@0f79.org",
+      "uid": "9cb4b181-a0c5-4b58-b584-490f598401cd@9cb4.org",
       "title": "CM: Théorie des organisations",
       "date": "2026-10-13",
       "start": "15:45",
@@ -506,7 +506,7 @@
       "teacher": "Dejean Karine"
     },
     {
-      "uid": "5ae7010d-8055-4fd7-a9d4-b0244f133d29@5ae7.org",
+      "uid": "153bc419-b542-4579-b773-3108be6047ab@153b.org",
       "title": "TP: Théorie des jeux",
       "date": "2026-10-13",
       "start": "15:45",
@@ -518,7 +518,7 @@
       "teacher": "Ghislain Cyril"
     },
     {
-      "uid": "8e08d5f4-5ffc-4135-bf4c-1b0ee63b7996@8e08.org",
+      "uid": "b439facb-376b-4f7c-b040-78e9865348bf@b439.org",
       "title": "CM: Public policy seminar",
       "date": "2026-10-14",
       "start": "08:30",
@@ -530,7 +530,7 @@
       "teacher": "Grandjean Gilles & Latzer Hélène"
     },
     {
-      "uid": "e59f9e85-2193-41ef-82b1-0e4a0a0734da@e59f.org",
+      "uid": "286fb133-e711-4887-a56d-3af1d75dd2b0@286f.org",
       "title": "CM: Public policy seminar",
       "date": "2026-10-14",
       "start": "08:30",
@@ -542,7 +542,7 @@
       "teacher": "Grandjean Gilles & Latzer Hélène"
     },
     {
-      "uid": "49239f9f-72ce-413a-9395-6602155a0f52@4923.org",
+      "uid": "c9b6a7f5-9c76-407d-b861-8fac29219afa@c9b6.org",
       "title": "TP: Gestion des opérations",
       "date": "2026-10-14",
       "start": "08:30",
@@ -554,7 +554,7 @@
       "teacher": "Polet Louis"
     },
     {
-      "uid": "ff36ef48-1cf5-44d4-9134-7e4f67e4b875@ff36.org",
+      "uid": "dd33bdb7-322c-4bdf-841b-198713a1009b@dd33.org",
       "title": "TP: Gestion des opérations",
       "date": "2026-10-14",
       "start": "13:30",
@@ -566,7 +566,7 @@
       "teacher": "Polet Louis"
     },
     {
-      "uid": "bcf84e3f-a9f7-4600-954a-e564ef70e1cb@bcf8.org",
+      "uid": "319374b5-2d6d-4279-85ea-2c51fd6eee22@3193.org",
       "title": "CM: Ethique et économie",
       "date": "2026-10-15",
       "start": "10:45",
@@ -578,7 +578,7 @@
       "teacher": "Vanderborght Yannick"
     },
     {
-      "uid": "f5e1678a-a6ff-40a0-9c82-db72a5908370@f5e1.org",
+      "uid": "013f7e6d-6345-4516-8f0c-bf99614a2f00@013f.org",
       "title": "CM: Econométrie",
       "date": "2026-10-15",
       "start": "13:30",
@@ -590,7 +590,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "ab8c4bcd-f723-4987-b295-0d6c7eea6b2b@ab8c.org",
+      "uid": "51a2eb65-2200-4a99-b9d3-0604010cdccf@51a2.org",
       "title": "CM: Gestion des opérations",
       "date": "2026-10-16",
       "start": "10:45",
@@ -602,7 +602,7 @@
       "teacher": "Laurier Wim"
     },
     {
-      "uid": "ddaeb3f4-afb4-422d-82f8-62bff70869cb@ddae.org",
+      "uid": "56c5939b-dadb-40d4-9897-433b7d787936@56c5.org",
       "title": "TP: Econométrie",
       "date": "2026-10-19",
       "start": "14:00",
@@ -614,7 +614,7 @@
       "teacher": "D'haegeleer Thaddée"
     },
     {
-      "uid": "caa98b30-fe7e-4cbc-b964-252ee3f8233f@caa9.org",
+      "uid": "8a9224ce-8651-4f5d-b742-1e210db21235@8a92.org",
       "title": "CM: Management et stratégie",
       "date": "2026-10-19",
       "start": "14:30",
@@ -626,7 +626,7 @@
       "teacher": "Hermant Pierre & Callens Isabelle"
     },
     {
-      "uid": "004b9666-1f18-4e7b-a179-0f9a27ca2e8d@004b.org",
+      "uid": "eec46f20-899d-4b61-bbca-09d8888de545@eec4.org",
       "title": "TP: Econométrie",
       "date": "2026-10-20",
       "start": "08:30",
@@ -638,7 +638,7 @@
       "teacher": "D'haegeleer Thaddée"
     },
     {
-      "uid": "ea569dff-88d4-45e0-aa7e-6b3e63b733c2@ea56.org",
+      "uid": "aa61f924-2e84-40e8-bb87-139f5bafac2d@aa61.org",
       "title": "CM: Econométrie",
       "date": "2026-10-20",
       "start": "10:45",
@@ -650,7 +650,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "399c4c0a-1c1e-4d88-b16e-313c614647ff@399c.org",
+      "uid": "450b03fc-1842-467c-917a-4e0a0544717d@450b.org",
       "title": "TP: Econométrie",
       "date": "2026-10-20",
       "start": "13:30",
@@ -662,7 +662,7 @@
       "teacher": "D'haegeleer Thaddée"
     },
     {
-      "uid": "de9bae09-72ce-4128-9cab-e38ef5a52e48@de9b.org",
+      "uid": "2c800123-3bac-46a4-8379-9532e053e996@2c80.org",
       "title": "CM: Théorie des organisations",
       "date": "2026-10-20",
       "start": "15:45",
@@ -674,7 +674,7 @@
       "teacher": "Dejean Karine"
     },
     {
-      "uid": "37d93c43-4196-44ff-ab25-11b4c5589c8c@37d9.org",
+      "uid": "d2ce1150-a63e-47cf-856e-8983b7954394@d2ce.org",
       "title": "CM: Public policy seminar",
       "date": "2026-10-21",
       "start": "08:30",
@@ -686,7 +686,7 @@
       "teacher": "Grandjean Gilles & Latzer Hélène"
     },
     {
-      "uid": "625c8f64-2fbb-4dbc-9668-dbfef162534f@625c.org",
+      "uid": "ce91bc75-0f25-4c1e-bdbb-e2297147e1b9@ce91.org",
       "title": "CM: Public policy seminar",
       "date": "2026-10-21",
       "start": "08:30",
@@ -698,7 +698,7 @@
       "teacher": "Grandjean Gilles & Latzer Hélène"
     },
     {
-      "uid": "d5239e5a-e0bc-4088-a285-ca427c6e41a2@d523.org",
+      "uid": "9f4b87f9-ab5e-4043-a17c-1b8040677ac3@9f4b.org",
       "title": "CM: Ethique et économie",
       "date": "2026-10-22",
       "start": "10:45",
@@ -710,7 +710,7 @@
       "teacher": "Vanderborght Yannick"
     },
     {
-      "uid": "d361eb42-ed7f-46ff-b073-6ace435f7134@d361.org",
+      "uid": "892a7782-f45a-4d65-8498-a91237eb650c@892a.org",
       "title": "CM: Econométrie",
       "date": "2026-10-22",
       "start": "13:30",
@@ -722,7 +722,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "dc7606cd-96f9-45e2-bafb-772b510dc094@dc76.org",
+      "uid": "95df06a1-99f3-42e3-985d-e960646156cf@95df.org",
       "title": "CM: Gestion des opérations",
       "date": "2026-10-23",
       "start": "10:45",
@@ -734,7 +734,7 @@
       "teacher": "Laurier Wim"
     },
     {
-      "uid": "3c38df25-b804-4110-b824-4f32d857223a@3c38.org",
+      "uid": "efeed211-a5a0-4883-9e8d-f3410fcc306b@efee.org",
       "title": "TP: Econométrie",
       "date": "2026-11-02",
       "start": "14:00",
@@ -746,7 +746,7 @@
       "teacher": "D'haegeleer Thaddée"
     },
     {
-      "uid": "7b48974b-932a-43a6-9b9d-2d3f6230dada@7b48.org",
+      "uid": "57bc2db1-7ee1-4d95-b1af-6d128556ce93@57bc.org",
       "title": "CM: Management et stratégie",
       "date": "2026-11-02",
       "start": "14:30",
@@ -758,7 +758,7 @@
       "teacher": "Hermant Pierre & Callens Isabelle"
     },
     {
-      "uid": "1766a23a-c34a-4962-ae95-52f2542808fb@1766.org",
+      "uid": "8bfc7e1b-b291-4e6d-94b6-f8fc5b6cd8e7@8bfc.org",
       "title": "TP: Econométrie",
       "date": "2026-11-03",
       "start": "08:30",
@@ -770,7 +770,7 @@
       "teacher": "D'haegeleer Thaddée"
     },
     {
-      "uid": "35f897d7-215c-45f6-861a-77342a39cb16@35f8.org",
+      "uid": "0354d217-e8d7-4246-aa0b-e1d0c7c98975@0354.org",
       "title": "CM: Econométrie",
       "date": "2026-11-03",
       "start": "10:45",
@@ -782,7 +782,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "526397cc-e06e-4335-84c7-0763eda3b36f@5263.org",
+      "uid": "4911518a-29bb-4dca-b9bc-d1b22a665451@4911.org",
       "title": "TP: Econométrie",
       "date": "2026-11-03",
       "start": "13:30",
@@ -794,7 +794,7 @@
       "teacher": "D'haegeleer Thaddée"
     },
     {
-      "uid": "1d02efdd-a4af-41ab-bb1e-8fcf1217bbd9@1d02.org",
+      "uid": "50a5c778-96ff-43db-b316-0539b5eadee9@50a5.org",
       "title": "CM: Théorie des organisations",
       "date": "2026-11-03",
       "start": "15:45",
@@ -806,7 +806,7 @@
       "teacher": "Dejean Karine"
     },
     {
-      "uid": "c0b3b41f-5092-4656-b8a9-976440e3b2c7@c0b3.org",
+      "uid": "e4e83c28-04a6-418a-82b2-d15c48519b78@e4e8.org",
       "title": "TP: Théorie des jeux",
       "date": "2026-11-03",
       "start": "15:45",
@@ -818,7 +818,7 @@
       "teacher": "Ghislain Cyril"
     },
     {
-      "uid": "ba80d450-9207-4698-ac87-c35db930738c@ba80.org",
+      "uid": "4da46478-ca55-4f2a-a3dc-6ed17a87abea@4da4.org",
       "title": "CM: Public policy seminar",
       "date": "2026-11-04",
       "start": "08:30",
@@ -830,7 +830,7 @@
       "teacher": "Grandjean Gilles & Latzer Hélène"
     },
     {
-      "uid": "3c8a1535-05a0-4792-9e0f-5ff9c96725d5@3c8a.org",
+      "uid": "aef9f26b-8634-48f0-8e12-3a578b87142b@aef9.org",
       "title": "CM: Public policy seminar",
       "date": "2026-11-04",
       "start": "08:30",
@@ -842,7 +842,7 @@
       "teacher": "Grandjean Gilles & Latzer Hélène"
     },
     {
-      "uid": "3097a18e-badb-4715-892a-c2be5d2d59ce@3097.org",
+      "uid": "7a526d78-6077-45d3-a246-7be0f5068f22@7a52.org",
       "title": "CM: Ethique et économie",
       "date": "2026-11-05",
       "start": "10:45",
@@ -854,7 +854,7 @@
       "teacher": "Vanderborght Yannick"
     },
     {
-      "uid": "695f7077-94a4-4bac-86ed-c43118457248@695f.org",
+      "uid": "215e61c7-902c-4319-9f55-711d074b8557@215e.org",
       "title": "CM: Gestion des opérations",
       "date": "2026-11-06",
       "start": "10:45",
@@ -866,7 +866,7 @@
       "teacher": "Laurier Wim"
     },
     {
-      "uid": "f29f78dd-9c49-43bd-82d9-a5c5d603230a@f29f.org",
+      "uid": "1ceed2c1-f43e-4753-9373-da78364e4643@1cee.org",
       "title": "CM: Econométrie",
       "date": "2026-11-06",
       "start": "13:30",
@@ -878,7 +878,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "da9b00d2-971a-40e2-afe6-eb583b13bc66@da9b.org",
+      "uid": "f8b8b8b0-29b8-4d42-8913-7d47b3655f04@f8b8.org",
       "title": "CM: Gestion des opérations",
       "date": "2026-11-09",
       "start": "08:30",
@@ -890,7 +890,7 @@
       "teacher": "Laurier Wim"
     },
     {
-      "uid": "d9062de9-9e78-4aef-a901-538a43dfe83e@d906.org",
+      "uid": "15f48aa4-b83f-434f-a65f-775c950ace65@15f4.org",
       "title": "CM: Management et stratégie",
       "date": "2026-11-09",
       "start": "14:30",
@@ -902,7 +902,7 @@
       "teacher": "Hermant Pierre & Callens Isabelle"
     },
     {
-      "uid": "a8b0b3f2-eccb-455c-a8f8-ad11231d78df@a8b0.org",
+      "uid": "caabd6d0-fce3-4c17-aa7f-d33735179830@caab.org",
       "title": "CM: Gestion des opérations",
       "date": "2026-11-10",
       "start": "09:30",
@@ -914,7 +914,7 @@
       "teacher": "Laurier Wim"
     },
     {
-      "uid": "9982a6f6-4bb3-42ca-abe1-b53f34dd7b5f@9982.org",
+      "uid": "b4f5c8d3-f9ef-4edd-a024-a57de3931db1@b4f5.org",
       "title": "CM: Econométrie",
       "date": "2026-11-10",
       "start": "10:45",
@@ -926,7 +926,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "06dbf561-da82-46b2-bf12-102293fa5864@06db.org",
+      "uid": "ab9d2799-fe0a-4828-bb72-6cfc1dd6ecac@ab9d.org",
       "title": "CM: Théorie des organisations",
       "date": "2026-11-10",
       "start": "15:45",
@@ -938,7 +938,7 @@
       "teacher": "Dejean Karine"
     },
     {
-      "uid": "942f514e-898e-4156-a933-db3208b5b3bd@942f.org",
+      "uid": "36d3e5ce-4168-47f4-971d-aaa8ebe44183@36d3.org",
       "title": "CM: Ethique et économie",
       "date": "2026-11-12",
       "start": "10:45",
@@ -950,7 +950,7 @@
       "teacher": "Vanderborght Yannick"
     },
     {
-      "uid": "2bff32ed-2c72-4777-8fa0-4b4fcd672569@2bff.org",
+      "uid": "8382033b-402b-41ec-bb0b-d815ab9b998b@8382.org",
       "title": "CM: Econométrie",
       "date": "2026-11-12",
       "start": "13:30",
@@ -962,7 +962,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "dfd450cb-2447-48d9-b7d8-c582aaeeed0e@dfd4.org",
+      "uid": "4d29b467-0f28-484c-be85-cc19dcb0326b@4d29.org",
       "title": "CM: Gestion des opérations",
       "date": "2026-11-13",
       "start": "10:45",
@@ -974,7 +974,7 @@
       "teacher": "Laurier Wim"
     },
     {
-      "uid": "e7b920d7-4eb5-4630-8a88-0747e6346134@e7b9.org",
+      "uid": "be288f35-70ac-4190-b4f1-dc215b0fe002@be28.org",
       "title": "TP: Econométrie",
       "date": "2026-11-16",
       "start": "14:00",
@@ -986,7 +986,7 @@
       "teacher": "D'haegeleer Thaddée"
     },
     {
-      "uid": "687a8150-d357-4b34-96bb-5596b30fa6bb@687a.org",
+      "uid": "7e442445-3846-47de-91fc-ac30872deed5@7e44.org",
       "title": "CM: Management et stratégie",
       "date": "2026-11-16",
       "start": "14:30",
@@ -998,7 +998,7 @@
       "teacher": "Hermant Pierre & Callens Isabelle"
     },
     {
-      "uid": "80f0adab-be1e-40a4-932d-0a05ff32bd35@80f0.org",
+      "uid": "9911a085-c658-4e61-bba1-7169279d9b02@9911.org",
       "title": "TP: Econométrie",
       "date": "2026-11-17",
       "start": "08:30",
@@ -1010,7 +1010,7 @@
       "teacher": "D'haegeleer Thaddée"
     },
     {
-      "uid": "14fd7058-9f9b-4ca2-a7c2-767f39f6fb35@14fd.org",
+      "uid": "20a247b0-aaef-47d6-acf3-e47dc524c237@20a2.org",
       "title": "CM: Econométrie",
       "date": "2026-11-17",
       "start": "10:45",
@@ -1022,7 +1022,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "1a1ab1a4-0184-42ef-ba5c-c692c3af8958@1a1a.org",
+      "uid": "86bc72d7-a25e-4e63-89d4-a8ab905ce2ef@86bc.org",
       "title": "TP: Econométrie",
       "date": "2026-11-17",
       "start": "13:30",
@@ -1034,7 +1034,7 @@
       "teacher": "D'haegeleer Thaddée"
     },
     {
-      "uid": "d94eb639-3953-4589-b54c-f5b6ec2ff440@d94e.org",
+      "uid": "372694fe-e311-4646-b155-6b733d0f4241@3726.org",
       "title": "CM: Théorie des organisations",
       "date": "2026-11-17",
       "start": "15:45",
@@ -1046,7 +1046,7 @@
       "teacher": "Dejean Karine"
     },
     {
-      "uid": "b1f154b1-b5aa-44b8-8f9a-bb3b5f9e2c83@b1f1.org",
+      "uid": "1386a8ed-ced6-4d9c-8415-c22d4fb2a771@1386.org",
       "title": "TP: Théorie des jeux",
       "date": "2026-11-17",
       "start": "15:45",
@@ -1058,7 +1058,7 @@
       "teacher": "Ghislain Cyril"
     },
     {
-      "uid": "03e4d728-6adf-4b39-9422-83c288590674@03e4.org",
+      "uid": "914381a4-ddc9-4e56-a9c2-0dfce4f5e702@9143.org",
       "title": "CM: Public policy seminar",
       "date": "2026-11-18",
       "start": "08:30",
@@ -1070,7 +1070,7 @@
       "teacher": "Grandjean Gilles & Latzer Hélène"
     },
     {
-      "uid": "686fe50c-2d02-442d-b43f-f87b8ad5262a@686f.org",
+      "uid": "46616f5c-1a98-42c8-b80d-aa7aa695e457@4661.org",
       "title": "CM: Public policy seminar",
       "date": "2026-11-18",
       "start": "08:30",
@@ -1082,7 +1082,7 @@
       "teacher": "Grandjean Gilles & Latzer Hélène"
     },
     {
-      "uid": "b85efd27-18c4-475d-910c-6952bc13d76c@b85e.org",
+      "uid": "1371bb2b-30d3-42e0-8e0c-fe9cd0bce2fa@1371.org",
       "title": "CM: Ethique et économie",
       "date": "2026-11-19",
       "start": "10:45",
@@ -1094,7 +1094,7 @@
       "teacher": "Vanderborght Yannick"
     },
     {
-      "uid": "32babdc6-d482-41ac-8f90-d3b9c92d3a9b@32ba.org",
+      "uid": "5149d298-4a7c-43db-8c6e-883362fac3bb@5149.org",
       "title": "CM: Econométrie",
       "date": "2026-11-19",
       "start": "13:30",
@@ -1106,7 +1106,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "7fa803e5-ad88-463c-880b-1528de749b27@7fa8.org",
+      "uid": "7b2f4d17-2e99-4b35-aefc-1b67cffc6186@7b2f.org",
       "title": "CM: Gestion des opérations",
       "date": "2026-11-20",
       "start": "10:45",
@@ -1118,7 +1118,7 @@
       "teacher": "Laurier Wim"
     },
     {
-      "uid": "3909ae17-30ab-4b16-886c-ebe44ff9187a@3909.org",
+      "uid": "fa209dd8-580e-4770-ac91-8a027dccab15@fa20.org",
       "title": "TP: Econométrie",
       "date": "2026-11-23",
       "start": "14:00",
@@ -1130,7 +1130,7 @@
       "teacher": "D'haegeleer Thaddée"
     },
     {
-      "uid": "b2d1b9d6-e06b-4599-abc1-ece7f104a655@b2d1.org",
+      "uid": "93bc2782-96dd-4f5a-9b9d-01b342af17d2@93bc.org",
       "title": "CM: Management et stratégie",
       "date": "2026-11-23",
       "start": "14:30",
@@ -1142,7 +1142,7 @@
       "teacher": "Hermant Pierre & Callens Isabelle"
     },
     {
-      "uid": "f9d6db6c-b851-448d-a3f4-0af1016974e1@f9d6.org",
+      "uid": "3df6531b-9c72-43f5-9e3f-598d8bf6ad17@3df6.org",
       "title": "TP: Econométrie",
       "date": "2026-11-24",
       "start": "08:30",
@@ -1154,7 +1154,7 @@
       "teacher": "D'haegeleer Thaddée"
     },
     {
-      "uid": "ca073118-6893-4262-b06e-5a514cbd2e89@ca07.org",
+      "uid": "d89a2f08-fcd4-4269-983d-72974abe05db@d89a.org",
       "title": "CM: Econométrie",
       "date": "2026-11-24",
       "start": "10:45",
@@ -1166,7 +1166,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "c29ece31-f710-492c-82b0-c2bd50404745@c29e.org",
+      "uid": "12c4b4ad-0f8b-48da-a328-0f4c8ef4ccd6@12c4.org",
       "title": "TP: Econométrie",
       "date": "2026-11-24",
       "start": "13:30",
@@ -1178,7 +1178,7 @@
       "teacher": "D'haegeleer Thaddée"
     },
     {
-      "uid": "9aa44cfb-af62-49e8-b20a-d4d0e22bfc10@9aa4.org",
+      "uid": "db78e3f6-11dd-4f18-a0e6-4563a701fc60@db78.org",
       "title": "CM: Théorie des organisations",
       "date": "2026-11-24",
       "start": "15:45",
@@ -1190,7 +1190,7 @@
       "teacher": "Dejean Karine"
     },
     {
-      "uid": "730d5f51-82ed-4a9f-a563-2a157a1d135d@730d.org",
+      "uid": "4e89fbe5-f477-4acd-b450-58c77d318a68@4e89.org",
       "title": "CM: Public policy seminar",
       "date": "2026-11-25",
       "start": "08:30",
@@ -1202,7 +1202,7 @@
       "teacher": "Grandjean Gilles & Latzer Hélène"
     },
     {
-      "uid": "9029580a-fdaf-480d-9774-ca676c104ded@9029.org",
+      "uid": "ec59c72a-d0b0-4998-933e-8fe595cb4c2e@ec59.org",
       "title": "CM: Public policy seminar",
       "date": "2026-11-25",
       "start": "08:30",
@@ -1214,7 +1214,7 @@
       "teacher": "Grandjean Gilles & Latzer Hélène"
     },
     {
-      "uid": "e05659b7-da59-4ee4-ae33-8d5edfe833ba@e056.org",
+      "uid": "69e24c96-c13e-414a-99f7-02893bddf2b4@69e2.org",
       "title": "TP: Gestion des opérations",
       "date": "2026-11-25",
       "start": "08:30",
@@ -1226,7 +1226,7 @@
       "teacher": "Polet Louis"
     },
     {
-      "uid": "87a51e36-0241-4d32-a4aa-b9da87c0dd18@87a5.org",
+      "uid": "56b21715-3d95-44ff-9eb0-0432a026ec5e@56b2.org",
       "title": "TP: Gestion des opérations",
       "date": "2026-11-25",
       "start": "13:30",
@@ -1238,7 +1238,7 @@
       "teacher": "Polet Louis"
     },
     {
-      "uid": "587aec45-c0d4-4679-887f-5ca7b2b2c5a8@587a.org",
+      "uid": "ec7b3c8b-ca90-4b80-9e47-de2cd77ae03f@ec7b.org",
       "title": "CM: Ethique et économie",
       "date": "2026-11-26",
       "start": "10:45",
@@ -1250,7 +1250,7 @@
       "teacher": "Vanderborght Yannick"
     },
     {
-      "uid": "69f53f6b-f17e-419d-96ff-02584106a553@69f5.org",
+      "uid": "fe45662a-8e62-4e96-af2d-fe503da0dc33@fe45.org",
       "title": "CM: Gestion des opérations",
       "date": "2026-11-27",
       "start": "10:45",
@@ -1262,7 +1262,7 @@
       "teacher": "Laurier Wim"
     },
     {
-      "uid": "2c320fe5-e3e1-4988-87e7-ad7d98cb259e@2c32.org",
+      "uid": "994c20ac-f6fd-4fab-8928-723f441810b3@994c.org",
       "title": "CM: Management et stratégie",
       "date": "2026-11-30",
       "start": "14:30",
@@ -1274,7 +1274,7 @@
       "teacher": "Hermant Pierre & Callens Isabelle"
     },
     {
-      "uid": "ba750bf1-4c2d-45d7-876d-0a26dd2b4d59@ba75.org",
+      "uid": "e2cfd7f8-a796-4885-a980-cb5ccff76b66@e2cf.org",
       "title": "CM: Econométrie",
       "date": "2026-12-01",
       "start": "10:45",
@@ -1286,7 +1286,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "32696e7a-807c-428b-8747-2b907f81b1ee@3269.org",
+      "uid": "546c0fc3-ec62-4b61-afc4-f31148dfc649@546c.org",
       "title": "CM: Théorie des organisations",
       "date": "2026-12-01",
       "start": "15:45",
@@ -1298,7 +1298,7 @@
       "teacher": "Dejean Karine"
     },
     {
-      "uid": "892deb3a-e6f5-4832-a791-003fbb0189d6@892d.org",
+      "uid": "da72a728-1fd8-4e8e-8740-d96e0abc71e4@da72.org",
       "title": "TP: Théorie des jeux",
       "date": "2026-12-01",
       "start": "15:45",
@@ -1310,7 +1310,7 @@
       "teacher": "Ghislain Cyril"
     },
     {
-      "uid": "b4711a35-81e8-4458-bd6b-a86c64556308@b471.org",
+      "uid": "295993cd-a724-4a8b-84f6-32bf85981824@2959.org",
       "title": "CM: Public policy seminar",
       "date": "2026-12-02",
       "start": "08:30",
@@ -1322,7 +1322,7 @@
       "teacher": "Grandjean Gilles & Latzer Hélène"
     },
     {
-      "uid": "4ad8ffab-9891-4f60-8020-0c301cdf1c77@4ad8.org",
+      "uid": "b85d8535-0d35-4b34-a33a-f8169a01a4e1@b85d.org",
       "title": "CM: Public policy seminar",
       "date": "2026-12-02",
       "start": "08:30",
@@ -1334,7 +1334,7 @@
       "teacher": "Grandjean Gilles & Latzer Hélène"
     },
     {
-      "uid": "49d9b5e6-2b82-4d37-8fe4-c8958eedc5bd@49d9.org",
+      "uid": "3f1cf0fe-d7f9-48bd-b352-3ec1c366ee3d@3f1c.org",
       "title": "CM: Ethique et économie",
       "date": "2026-12-03",
       "start": "10:45",
@@ -1346,7 +1346,7 @@
       "teacher": "Vanderborght Yannick"
     },
     {
-      "uid": "e7dc65a9-958c-469e-bb1d-2914a681eaee@e7dc.org",
+      "uid": "117b2d2c-df1d-4bf7-a339-546bd3124cb1@117b.org",
       "title": "CM: Gestion des opérations",
       "date": "2026-12-04",
       "start": "10:45",
@@ -1358,7 +1358,7 @@
       "teacher": "Laurier Wim"
     },
     {
-      "uid": "de1388ff-9720-4ca9-a94f-1043befa9979@de13.org",
+      "uid": "43a18eed-3dc5-4256-a7f3-6c32484c68ff@43a1.org",
       "title": "CM: Management et stratégie",
       "date": "2026-12-07",
       "start": "14:30",
@@ -1370,7 +1370,7 @@
       "teacher": "Hermant Pierre & Callens Isabelle"
     },
     {
-      "uid": "c543339e-64e9-4f35-b6e3-32f5971b91c2@c543.org",
+      "uid": "37bc7855-41b6-4cab-9f9f-74199b755ac6@37bc.org",
       "title": "CM: Théorie des organisations",
       "date": "2026-12-08",
       "start": "15:45",
@@ -1382,7 +1382,7 @@
       "teacher": "Dejean Karine"
     },
     {
-      "uid": "77703a22-4d26-4f46-9b0c-589420c99bce@7770.org",
+      "uid": "dc5dfcc1-e5da-4d9c-a09b-3c7c921a68e7@dc5d.org",
       "title": "CM: Public policy seminar",
       "date": "2026-12-09",
       "start": "08:30",
@@ -1394,7 +1394,7 @@
       "teacher": "Grandjean Gilles & Latzer Hélène"
     },
     {
-      "uid": "60bfafa9-76f2-41a0-8354-70274b4cfaf9@60bf.org",
+      "uid": "5961a689-5fc3-4d36-8e84-3d5b0c6520fe@5961.org",
       "title": "CM: Public policy seminar",
       "date": "2026-12-09",
       "start": "08:30",
@@ -1406,7 +1406,7 @@
       "teacher": "Grandjean Gilles & Latzer Hélène"
     },
     {
-      "uid": "c17f84af-dbac-4965-bf7c-4866809cfddc@c17f.org",
+      "uid": "1c0f3305-c4a1-4dd3-a572-359cdf0b8bad@1c0f.org",
       "title": "TP: Gestion des opérations",
       "date": "2026-12-09",
       "start": "08:30",
@@ -1418,7 +1418,7 @@
       "teacher": "Polet Louis"
     },
     {
-      "uid": "bfec52bc-8ea1-4e17-8ecd-f2f561937748@bfec.org",
+      "uid": "f2f1f3f4-2b61-432e-912c-4a532497696f@f2f1.org",
       "title": "TP: Gestion des opérations",
       "date": "2026-12-09",
       "start": "13:30",
@@ -1430,7 +1430,7 @@
       "teacher": "Polet Louis"
     },
     {
-      "uid": "f14fa321-fab3-4e4a-a717-ff3fd98c07af@f14f.org",
+      "uid": "e98a2122-4d55-4a96-a9e9-038fbbaea932@e98a.org",
       "title": "CM: Ethique et économie",
       "date": "2026-12-10",
       "start": "10:45",
@@ -1442,7 +1442,7 @@
       "teacher": "Vanderborght Yannick"
     },
     {
-      "uid": "04226495-0a85-4287-8467-efef1dcc4c00@0422.org",
+      "uid": "e4c78357-3a08-4b44-909b-f5fd87f72f5e@e4c7.org",
       "title": "CM: Management et stratégie",
       "date": "2026-12-14",
       "start": "14:30",
@@ -1454,7 +1454,7 @@
       "teacher": "Hermant Pierre & Callens Isabelle"
     },
     {
-      "uid": "3bafaa38-3afd-40f6-831e-b02f8ae560d8@3baf.org",
+      "uid": "0e80081e-5a9a-4bf6-889a-1f1fa49977a3@0e80.org",
       "title": "CM: Théorie des organisations",
       "date": "2026-12-15",
       "start": "15:45",
@@ -1466,7 +1466,7 @@
       "teacher": "Dejean Karine"
     },
     {
-      "uid": "2e404383-6af6-4845-8853-8f7ae748062f@2e40.org",
+      "uid": "ca8d48f0-9f08-4408-aee0-9d14a59e2162@ca8d.org",
       "title": "TP: Théorie des jeux",
       "date": "2026-12-15",
       "start": "15:45",
@@ -1478,7 +1478,7 @@
       "teacher": "Ghislain Cyril"
     },
     {
-      "uid": "16080939-d94a-4e78-9da4-e489ecdf382c@1608.org",
+      "uid": "f99b5f31-061b-4c8f-8f54-20015c1b8fa0@f99b.org",
       "title": "CM: Public policy seminar",
       "date": "2026-12-16",
       "start": "08:30",
@@ -1490,7 +1490,7 @@
       "teacher": "Grandjean Gilles & Latzer Hélène"
     },
     {
-      "uid": "73baa67e-8572-4611-ad0b-cadf6d1ec2d3@73ba.org",
+      "uid": "46f51a4b-27b9-4ef8-89ff-23f77d973848@46f5.org",
       "title": "CM: Public policy seminar",
       "date": "2026-12-16",
       "start": "08:30",
@@ -1502,7 +1502,7 @@
       "teacher": "Grandjean Gilles & Latzer Hélène"
     },
     {
-      "uid": "d5b121c2-9c11-4dda-81c6-b23c05237ecf@d5b1.org",
+      "uid": "ab796a43-8413-43a2-9ef9-020ad30ccf1f@ab79.org",
       "title": "CM: Ethique et économie",
       "date": "2026-12-17",
       "start": "10:45",
@@ -1514,7 +1514,7 @@
       "teacher": "Vanderborght Yannick"
     },
     {
-      "uid": "3e62afe5-c6ef-40d7-910d-553c8b3ff492@3e62.org",
+      "uid": "f04983f0-d5ed-4209-acee-8cd92afb2fb5@f049.org",
       "title": "CM: Gestion des opérations",
       "date": "2026-12-18",
       "start": "10:45",
@@ -1526,7 +1526,7 @@
       "teacher": "Laurier Wim"
     },
     {
-      "uid": "62591aba-82c9-4773-966d-c3099976ca67@6259.org",
+      "uid": "f77da158-3117-48d2-8821-b164b086b958@f77d.org",
       "title": "OTHER: Théorie des organisations",
       "date": "2026-12-18",
       "start": "11:45",
@@ -1538,7 +1538,7 @@
       "teacher": "Dejean Karine"
     },
     {
-      "uid": "39d0a919-3854-47fd-9383-c1ff196806d1@39d0.org",
+      "uid": "cbb81b3d-aa27-44df-95a7-1422bd64d442@cbb8.org",
       "title": "OTHER: Econométrie",
       "date": "2027-01-04",
       "start": "00:00",
@@ -1550,7 +1550,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "e8361862-1f71-40d8-b479-2298b3cc1d6c@e836.org",
+      "uid": "f323a3fc-dda5-41b9-8d8a-364a74511188@f323.org",
       "title": "EXAM: Gestion des opérations",
       "date": "2027-01-06",
       "start": "09:00",
@@ -1562,7 +1562,7 @@
       "teacher": "Laurier Wim & Polet Louis"
     },
     {
-      "uid": "ce7d8482-14d6-473b-a880-bc412beb79fa@ce7d.org",
+      "uid": "db113d92-9b1e-49ba-8133-c6e489e85927@db11.org",
       "title": "EXAM: Gestion des opérations",
       "date": "2027-01-08",
       "start": "10:00",
@@ -1574,7 +1574,7 @@
       "teacher": "Laurier Wim"
     },
     {
-      "uid": "d8658887-1902-4e91-a3ed-788e22f61b11@d865.org",
+      "uid": "e2bf8791-07bf-4ee1-950b-aad72a08d0ce@e2bf.org",
       "title": "EXAM: Théorie des organisations",
       "date": "2027-01-09",
       "start": "09:00",
@@ -1586,7 +1586,7 @@
       "teacher": "Dejean Karine"
     },
     {
-      "uid": "aa47ba8c-263a-4661-93d3-438c86f94ee5@aa47.org",
+      "uid": "072304db-4bdc-412e-99ff-87172fd100a7@0723.org",
       "title": "EXAM: Environmental Economics",
       "date": "2027-01-11",
       "start": "13:30",
@@ -1598,7 +1598,7 @@
       "teacher": "Hamaide Bertrand"
     },
     {
-      "uid": "a9913506-bd70-4c91-b043-e298bf8ecd30@a991.org",
+      "uid": "e88a4332-9a6c-4117-9e13-c773a760b3e0@e88a.org",
       "title": "EXAM: Ethique et économie",
       "date": "2027-01-12",
       "start": "10:00",
@@ -1610,7 +1610,7 @@
       "teacher": "Vanderborght Yannick"
     },
     {
-      "uid": "8d3a72ec-1776-446e-afb5-39273d1652b6@8d3a.org",
+      "uid": "ca6f1538-101c-4c98-937e-4e5c30b135a3@ca6f.org",
       "title": "EXAM: Théorie des jeux",
       "date": "2027-01-14",
       "start": "09:00",
@@ -1622,7 +1622,7 @@
       "teacher": "Mauleon Ana"
     },
     {
-      "uid": "6e7e68dd-1a0c-4f94-b298-9d86911d2a47@6e7e.org",
+      "uid": "575fdd99-b609-43fb-9c70-3b5dbac8e1f5@575f.org",
       "title": "EXAM: Gestion des opérations",
       "date": "2027-01-14",
       "start": "10:00",
@@ -1634,7 +1634,7 @@
       "teacher": "Laurier Wim"
     },
     {
-      "uid": "610e41d5-08e7-4254-94a4-f11b8998bff3@610e.org",
+      "uid": "ec31458f-44b7-44c8-9ff8-8698fde1b2b3@ec31.org",
       "title": "EXAM: Gestion des opérations",
       "date": "2027-01-15",
       "start": "10:00",
@@ -1646,7 +1646,7 @@
       "teacher": "Laurier Wim"
     },
     {
-      "uid": "31d24807-c0f0-41e6-b3d8-ee9c9eee07a0@31d2.org",
+      "uid": "7235eb98-05aa-4faa-8a43-e809a9b4292a@7235.org",
       "title": "EXAM: Gestion des opérations",
       "date": "2027-01-16",
       "start": "09:00",
@@ -1658,7 +1658,7 @@
       "teacher": "Laurier Wim & Polet Louis"
     },
     {
-      "uid": "28af7fe1-a974-4850-8df2-e170609d1cdc@28af.org",
+      "uid": "4031eed6-9fdf-43bc-9428-c9d3bee4eb93@4031.org",
       "title": "EXAM: Gestion des opérations",
       "date": "2027-01-16",
       "start": "14:00",
@@ -1670,7 +1670,7 @@
       "teacher": "Laurier Wim"
     },
     {
-      "uid": "ce356af1-5590-40cb-b204-cb5bb31c84df@ce35.org",
+      "uid": "a4d5d113-1378-4146-9d56-1343b92c07d8@a4d5.org",
       "title": "EXAM: Econométrie",
       "date": "2027-01-19",
       "start": "14:00",
@@ -1682,7 +1682,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "1e84bc55-56d9-4348-b699-6d9d275d37c5@1e84.org",
+      "uid": "f80678d3-d39a-4b10-b968-c82429c549e4@f806.org",
       "title": "EXAM: Mens en organisatie",
       "date": "2027-01-20",
       "start": "09:00",
@@ -1694,7 +1694,7 @@
       "teacher": "Salle des examens"
     },
     {
-      "uid": "f71b0333-4f6a-4f6d-b6ac-f2ec67f4d66e@f71b.org",
+      "uid": "dc01228f-da61-4c00-852f-71943a263adc@dc01.org",
       "title": "EXAM: Mens en organisatie",
       "date": "2027-01-21",
       "start": "09:00",
@@ -1706,7 +1706,7 @@
       "teacher": "ECGE/INGE"
     },
     {
-      "uid": "e39cf894-be0a-41ab-bcbc-4d19a48be481@e39c.org",
+      "uid": "1db4dae9-4a86-4401-a0f9-2e15f5651f98@1db4.org",
       "title": "EXAM: Gestion des opérations",
       "date": "2027-01-21",
       "start": "10:00",
@@ -1718,7 +1718,7 @@
       "teacher": "Laurier Wim"
     },
     {
-      "uid": "18733964-1a32-4ccc-b5e0-1100e79b44a5@1873.org",
+      "uid": "33c81787-cb6a-49f7-8723-75e089d7d98f@33c8.org",
       "title": "EXAM: Management et stratégie",
       "date": "2027-01-21",
       "start": "13:00",
@@ -1730,7 +1730,7 @@
       "teacher": "Hermant Pierre & Callens Isabelle"
     },
     {
-      "uid": "281033c9-e50f-45ee-82b1-1a3eb6fb6e1c@2810.org",
+      "uid": "cf8c04d7-c79d-449a-95fe-a97afec1476a@cf8c.org",
       "title": "CM: Simulation de gestion - jeu d'entreprise",
       "date": "2027-02-01",
       "start": "08:30",
@@ -1742,7 +1742,7 @@
       "teacher": "Girard Alexandre"
     },
     {
-      "uid": "b9aeed48-0a32-4357-9272-79c3662811fd@b9ae.org",
+      "uid": "54f29e6b-df05-4807-bd84-157a22eba85c@54f2.org",
       "title": "CM: Défis et enjeux environnementaux",
       "date": "2027-02-02",
       "start": "17:15",
@@ -1754,7 +1754,7 @@
       "teacher": "Frison Christine"
     },
     {
-      "uid": "e5dc4094-ac01-4b23-919e-749474a5f143@e5dc.org",
+      "uid": "6e2c9430-6e97-4721-86ee-9a1bb6b11b21@6e2c.org",
       "title": "CM: Economie industrielle",
       "date": "2027-02-03",
       "start": "10:45",
@@ -1766,7 +1766,7 @@
       "teacher": "Grandjean Gilles"
     },
     {
-      "uid": "e4cf6e8b-1383-40d3-8c05-30e28f6607e0@e4cf.org",
+      "uid": "a182ec44-5f4d-44c4-b175-089ce98521d9@a182.org",
       "title": "CM: Economie industrielle",
       "date": "2027-02-03",
       "start": "13:30",
@@ -1778,7 +1778,7 @@
       "teacher": "Grandjean Gilles"
     },
     {
-      "uid": "71662f47-a034-493b-aa7d-c10497fbb243@7166.org",
+      "uid": "f2e45e72-0f54-4325-8d2e-fc0c99c4d917@f2e4.org",
       "title": "CM: Simulation de gestion - jeu d'entreprise",
       "date": "2027-02-03",
       "start": "15:45",
@@ -1790,7 +1790,7 @@
       "teacher": "Girard Alexandre"
     },
     {
-      "uid": "6d5a78c2-c3dc-40a8-8f1f-dc5022b3b2a7@6d5a.org",
+      "uid": "93e59552-356f-42e4-9a20-0cffb8fa224a@93e5.org",
       "title": "CM: Simulation de gestion - jeu d'entreprise",
       "date": "2027-02-08",
       "start": "08:30",
@@ -1802,7 +1802,7 @@
       "teacher": "Girard Alexandre"
     },
     {
-      "uid": "cfabe47b-b745-4108-af73-07c25e182c76@cfab.org",
+      "uid": "c6c064bc-409a-4df8-bc88-3e7dc1103220@c6c0.org",
       "title": "CM: Corporate Finance",
       "date": "2027-02-08",
       "start": "13:30",
@@ -1814,7 +1814,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "50154b0c-b0e7-4fa8-ab56-d5716e348830@5015.org",
+      "uid": "98a7b642-4c1c-464f-b932-491fa5ee083b@98a7.org",
       "title": "CM: ICT Management",
       "date": "2027-02-09",
       "start": "10:30",
@@ -1826,7 +1826,7 @@
       "teacher": ""
     },
     {
-      "uid": "ae2c6f37-c451-4713-bb2f-922ae3ce214c@ae2c.org",
+      "uid": "9c5e2053-a360-4bc8-bbfd-1142e9345038@9c5e.org",
       "title": "CM: ICT Management",
       "date": "2027-02-09",
       "start": "13:30",
@@ -1838,7 +1838,7 @@
       "teacher": ""
     },
     {
-      "uid": "0c88dc7c-2955-4ef2-8c9a-f8549fc0ec65@0c88.org",
+      "uid": "bfe57010-645e-45c1-9275-f5f19d58a835@bfe5.org",
       "title": "CM: Défis et enjeux environnementaux",
       "date": "2027-02-09",
       "start": "17:15",
@@ -1850,7 +1850,7 @@
       "teacher": "Frison Christine"
     },
     {
-      "uid": "bc618d0a-c344-4c3f-9b40-a39f64d6b3f5@bc61.org",
+      "uid": "98c9fdb6-cc70-449d-a0bc-24ba53b27442@98c9.org",
       "title": "CM: Economie industrielle",
       "date": "2027-02-10",
       "start": "10:45",
@@ -1862,7 +1862,7 @@
       "teacher": "Grandjean Gilles"
     },
     {
-      "uid": "c2a567a0-4d9c-48af-b3cc-e529a7327ed8@c2a5.org",
+      "uid": "deb4df30-8087-421c-80a6-91d6fec4412f@deb4.org",
       "title": "CM: Economie industrielle",
       "date": "2027-02-10",
       "start": "13:30",
@@ -1874,7 +1874,7 @@
       "teacher": "Grandjean Gilles"
     },
     {
-      "uid": "ebdf9921-9418-47ff-a033-671a35a3dbb0@ebdf.org",
+      "uid": "ade625e3-8eb8-4cb3-bea2-4cd3114c8953@ade6.org",
       "title": "CM: Simulation de gestion - jeu d'entreprise",
       "date": "2027-02-10",
       "start": "15:45",
@@ -1886,7 +1886,7 @@
       "teacher": "Girard Alexandre"
     },
     {
-      "uid": "7d8aff61-6b8f-43fa-a7bb-73281edcc9ba@7d8a.org",
+      "uid": "f174f171-4682-4691-a8c3-3f56a21b206a@f174.org",
       "title": "CM: ICT Management",
       "date": "2027-02-12",
       "start": "10:30",
@@ -1898,7 +1898,7 @@
       "teacher": ""
     },
     {
-      "uid": "c6d922ea-da17-4b90-a39a-26bb92281fcd@c6d9.org",
+      "uid": "608fa650-2981-4878-b2b5-fad657bd89ad@608f.org",
       "title": "CM: Corporate Finance",
       "date": "2027-02-12",
       "start": "10:45",
@@ -1910,7 +1910,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "d40f0ede-67b7-4485-be05-0b6f86ee4933@d40f.org",
+      "uid": "142b9908-fc96-4bf0-8da8-6083b5c64759@142b.org",
       "title": "CM: Simulation de gestion - jeu d'entreprise",
       "date": "2027-02-15",
       "start": "08:30",
@@ -1922,7 +1922,7 @@
       "teacher": "Girard Alexandre"
     },
     {
-      "uid": "ddeaffac-2cda-41e9-b4a0-9018ba37a214@ddea.org",
+      "uid": "321d546b-8e09-49bd-a3c1-e0077c644975@321d.org",
       "title": "CM: Corporate Finance",
       "date": "2027-02-15",
       "start": "13:30",
@@ -1934,7 +1934,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "477d0099-d84c-473a-ba38-bf0d4b560499@477d.org",
+      "uid": "d8bbf03e-ca12-4ee3-9778-db2633805438@d8bb.org",
       "title": "CM: Défis et enjeux environnementaux",
       "date": "2027-02-16",
       "start": "17:15",
@@ -1946,7 +1946,7 @@
       "teacher": "Frison Christine"
     },
     {
-      "uid": "e4796669-7682-40a4-969d-3d97d182b5ea@e479.org",
+      "uid": "b2317b30-80d1-4135-808e-214a2c461e12@b231.org",
       "title": "CM: Economie industrielle",
       "date": "2027-02-17",
       "start": "10:45",
@@ -1958,7 +1958,7 @@
       "teacher": "Grandjean Gilles"
     },
     {
-      "uid": "3c83c3b7-498f-4eaa-8799-2eb8ab6f1478@3c83.org",
+      "uid": "87714a69-0e43-4746-a5fe-3c3ed7134d00@8771.org",
       "title": "CM: Economie industrielle",
       "date": "2027-02-17",
       "start": "13:30",
@@ -1970,7 +1970,7 @@
       "teacher": "Grandjean Gilles"
     },
     {
-      "uid": "4146ad76-ee85-4918-a74a-779b36c837e3@4146.org",
+      "uid": "ab802d0b-3c3e-4e33-85db-c7e31fd4f2c0@ab80.org",
       "title": "CM: Simulation de gestion - jeu d'entreprise",
       "date": "2027-02-17",
       "start": "15:45",
@@ -1982,7 +1982,7 @@
       "teacher": "Girard Alexandre"
     },
     {
-      "uid": "1675075d-e739-4be5-b028-c8dad3e63ab2@1675.org",
+      "uid": "3bc75b41-ed2a-442a-a084-f1477ebf9fb1@3bc7.org",
       "title": "CM: Corporate Finance",
       "date": "2027-02-19",
       "start": "10:45",
@@ -1994,7 +1994,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "38468056-2dfc-4545-938d-6cdb0ea48d97@3846.org",
+      "uid": "8478915e-cb72-4d83-8717-569a9ffc4250@8478.org",
       "title": "CM: ICT Management",
       "date": "2027-02-19",
       "start": "13:30",
@@ -2006,7 +2006,7 @@
       "teacher": ""
     },
     {
-      "uid": "8ecdf790-3cef-4783-a2c8-2d2600f5972f@8ecd.org",
+      "uid": "df6f5ad3-9939-4385-b2d1-d4dcd64c3cb2@df6f.org",
       "title": "CM: Simulation de gestion - jeu d'entreprise",
       "date": "2027-02-22",
       "start": "08:30",
@@ -2018,7 +2018,7 @@
       "teacher": "Girard Alexandre"
     },
     {
-      "uid": "b7e6b585-c7cc-4559-8c89-6e0803e194a6@b7e6.org",
+      "uid": "bd0da07e-5611-45f9-be05-0cff7eccb147@bd0d.org",
       "title": "CM: Corporate Finance",
       "date": "2027-02-22",
       "start": "13:30",
@@ -2030,7 +2030,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "825c5eaa-a94b-4382-aa03-600a430364b6@825c.org",
+      "uid": "56dc905b-de2f-466a-acbf-aa55ebf750f8@56dc.org",
       "title": "CM: ICT Management",
       "date": "2027-02-23",
       "start": "10:30",
@@ -2042,7 +2042,7 @@
       "teacher": ""
     },
     {
-      "uid": "9195f5b1-4811-46d4-8c1f-d21c5f6e2ba9@9195.org",
+      "uid": "f25aa69c-be65-4b57-89d4-c4cccc45b1ae@f25a.org",
       "title": "CM: ICT Management",
       "date": "2027-02-23",
       "start": "13:30",
@@ -2054,7 +2054,7 @@
       "teacher": ""
     },
     {
-      "uid": "02e1178b-60c9-47ee-b8a9-cb03cf9eb12b@02e1.org",
+      "uid": "dc59369e-8a3e-4b41-8e7c-a429c605bc2f@dc59.org",
       "title": "CM: Défis et enjeux environnementaux",
       "date": "2027-02-23",
       "start": "17:15",
@@ -2066,7 +2066,7 @@
       "teacher": "Frison Christine"
     },
     {
-      "uid": "732b36cd-60bf-4287-9f24-b5715651eaa6@732b.org",
+      "uid": "79382de5-992a-4f50-a55e-b6a94c866021@7938.org",
       "title": "CM: Economie industrielle",
       "date": "2027-02-24",
       "start": "10:45",
@@ -2078,7 +2078,7 @@
       "teacher": "Grandjean Gilles"
     },
     {
-      "uid": "7230d08e-abfd-4310-aab8-97476e6005f6@7230.org",
+      "uid": "6472dd16-8687-4bd3-b4b5-f33a3c802431@6472.org",
       "title": "CM: Economie industrielle",
       "date": "2027-02-24",
       "start": "13:30",
@@ -2090,7 +2090,7 @@
       "teacher": "Grandjean Gilles"
     },
     {
-      "uid": "cc1cb13c-b3a5-4b58-a7d9-15b9cde5c916@cc1c.org",
+      "uid": "eff1ab3b-ff8b-4b0b-b93d-6ab5a2f48efb@eff1.org",
       "title": "CM: Simulation de gestion - jeu d'entreprise",
       "date": "2027-02-24",
       "start": "15:45",
@@ -2102,7 +2102,7 @@
       "teacher": "Girard Alexandre"
     },
     {
-      "uid": "775b93a8-68ca-4326-94b1-54c2bd69085a@775b.org",
+      "uid": "a4d7683e-e26b-40eb-b8cb-94f11c4819e5@a4d7.org",
       "title": "CM: ICT Management",
       "date": "2027-02-26",
       "start": "10:30",
@@ -2114,7 +2114,7 @@
       "teacher": ""
     },
     {
-      "uid": "86ad9287-57ec-4082-8f97-f8f7b8548e78@86ad.org",
+      "uid": "e8337da4-1baf-4ecf-9691-aa6d1df1f299@e833.org",
       "title": "CM: Corporate Finance",
       "date": "2027-02-26",
       "start": "10:45",
@@ -2126,7 +2126,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "4ec63e2d-3aa8-419a-9db2-55138e24052e@4ec6.org",
+      "uid": "1871ffd8-b162-4ea1-99fd-f200ca614484@1871.org",
       "title": "CM: Simulation de gestion - jeu d'entreprise",
       "date": "2027-03-01",
       "start": "08:30",
@@ -2138,7 +2138,7 @@
       "teacher": "Girard Alexandre"
     },
     {
-      "uid": "d2342efc-d370-473e-a464-a6861643dae9@d234.org",
+      "uid": "d5efff05-8c12-41e6-8a37-bb776eaf5513@d5ef.org",
       "title": "CM: Corporate Finance",
       "date": "2027-03-01",
       "start": "13:30",
@@ -2150,7 +2150,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "6c93ad2b-d99a-40b4-9887-42954ba77da8@6c93.org",
+      "uid": "a5afc525-cbc5-4093-9899-91be45e6f10e@a5af.org",
       "title": "CM: Défis et enjeux environnementaux",
       "date": "2027-03-02",
       "start": "17:15",
@@ -2162,7 +2162,7 @@
       "teacher": "Frison Christine"
     },
     {
-      "uid": "93e06fe5-9c86-45ea-9d82-c1b4aadc146e@93e0.org",
+      "uid": "3d3d47df-6985-4236-9b09-292673d182f5@3d3d.org",
       "title": "CM: Economie industrielle",
       "date": "2027-03-03",
       "start": "10:45",
@@ -2174,7 +2174,7 @@
       "teacher": "Grandjean Gilles"
     },
     {
-      "uid": "632da4b2-a8ad-4d23-8df2-2762c2941dbd@632d.org",
+      "uid": "95ed3411-57c0-4728-b66d-22e6f16fc567@95ed.org",
       "title": "CM: Economie industrielle",
       "date": "2027-03-03",
       "start": "13:30",
@@ -2186,7 +2186,7 @@
       "teacher": "Grandjean Gilles"
     },
     {
-      "uid": "82ec0f14-7f82-4b77-a721-d6731c3f9910@82ec.org",
+      "uid": "59d9558e-feca-464c-b1a0-bc0517b3d566@59d9.org",
       "title": "CM: Simulation de gestion - jeu d'entreprise",
       "date": "2027-03-03",
       "start": "15:45",
@@ -2198,7 +2198,7 @@
       "teacher": "Girard Alexandre"
     },
     {
-      "uid": "caa11887-1d94-4a77-a5b4-cd46ddde63b6@caa1.org",
+      "uid": "93043312-af39-4305-a009-b0a9d4091cc2@9304.org",
       "title": "CM: Corporate Finance",
       "date": "2027-03-05",
       "start": "10:45",
@@ -2210,7 +2210,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "805a1e73-8d4e-4a3b-a0f4-1f4f11664b2c@805a.org",
+      "uid": "453a8342-d25f-4981-8fa2-f4edfb0f4cd4@453a.org",
       "title": "CM: ICT Management",
       "date": "2027-03-05",
       "start": "13:30",
@@ -2222,7 +2222,7 @@
       "teacher": ""
     },
     {
-      "uid": "db116623-bbd0-4819-9c06-0d0bef90902b@db11.org",
+      "uid": "f51bfaac-0868-486c-9acf-8632e175e0f8@f51b.org",
       "title": "CM: Simulation de gestion - jeu d'entreprise",
       "date": "2027-03-08",
       "start": "08:30",
@@ -2234,7 +2234,7 @@
       "teacher": "Girard Alexandre"
     },
     {
-      "uid": "2340e482-076d-471f-bb17-8cb7e21e0b8f@2340.org",
+      "uid": "aa7e5f71-0cf7-4eda-b292-db19766ffb77@aa7e.org",
       "title": "CM: Corporate Finance",
       "date": "2027-03-08",
       "start": "13:30",
@@ -2246,7 +2246,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "b97b014b-a05b-4ef1-b9a4-f49eb4d0a0ff@b97b.org",
+      "uid": "f81e56a5-b0a1-44c7-8714-ca7e2097c082@f81e.org",
       "title": "CM: ICT Management",
       "date": "2027-03-09",
       "start": "10:30",
@@ -2258,7 +2258,7 @@
       "teacher": ""
     },
     {
-      "uid": "6e6063a1-fcec-482b-8c13-12c96d8db7f5@6e60.org",
+      "uid": "4c9fe09e-5bad-4807-ae9b-f659dd5aa07b@4c9f.org",
       "title": "CM: ICT Management",
       "date": "2027-03-09",
       "start": "13:30",
@@ -2270,7 +2270,7 @@
       "teacher": ""
     },
     {
-      "uid": "8677266e-912c-42ba-8c01-d5518b60560b@8677.org",
+      "uid": "cc1f82cc-99cd-4bda-8974-7cece5e5bd86@cc1f.org",
       "title": "CM: Défis et enjeux environnementaux",
       "date": "2027-03-09",
       "start": "17:15",
@@ -2282,7 +2282,7 @@
       "teacher": "Frison Christine"
     },
     {
-      "uid": "de5d0dea-f919-4907-bee1-0d93b5286777@de5d.org",
+      "uid": "b881f2bc-08aa-4121-b751-deccf4eb306f@b881.org",
       "title": "CM: Economie industrielle",
       "date": "2027-03-10",
       "start": "10:45",
@@ -2294,7 +2294,7 @@
       "teacher": "Grandjean Gilles"
     },
     {
-      "uid": "91b9ef17-3eed-4173-a070-efc885d73ee3@91b9.org",
+      "uid": "7e7fdb12-88f2-441c-991c-373f44c64a49@7e7f.org",
       "title": "CM: Economie industrielle",
       "date": "2027-03-10",
       "start": "13:30",
@@ -2306,7 +2306,7 @@
       "teacher": "Grandjean Gilles"
     },
     {
-      "uid": "cb54d3a4-a0b4-4564-90a6-b210c8d73577@cb54.org",
+      "uid": "7493a0e5-7604-407c-a694-11a8ce94a434@7493.org",
       "title": "CM: Simulation de gestion - jeu d'entreprise",
       "date": "2027-03-10",
       "start": "15:45",
@@ -2318,7 +2318,7 @@
       "teacher": "Girard Alexandre"
     },
     {
-      "uid": "474f9bed-be0d-46e5-b0ff-5c39415f203f@474f.org",
+      "uid": "ff8c0ccf-9cba-49c4-8f77-eb19359a456f@ff8c.org",
       "title": "CM: ICT Management",
       "date": "2027-03-12",
       "start": "10:30",
@@ -2330,7 +2330,7 @@
       "teacher": ""
     },
     {
-      "uid": "050a151f-15cc-4597-b92e-4989cd1f8ccf@050a.org",
+      "uid": "ae1735d5-a9d3-40f0-ba62-6da730dafa2d@ae17.org",
       "title": "CM: Corporate Finance",
       "date": "2027-03-12",
       "start": "10:45",
@@ -2342,7 +2342,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "5232b5aa-5d66-48c9-805a-7be21cc52418@5232.org",
+      "uid": "fb6f7ff9-31f1-45e4-bdd1-589b7fe315ed@fb6f.org",
       "title": "CM: Simulation de gestion - jeu d'entreprise",
       "date": "2027-03-15",
       "start": "08:30",
@@ -2354,7 +2354,7 @@
       "teacher": "Girard Alexandre"
     },
     {
-      "uid": "0c6d74b7-0721-4204-9ec2-8f7012d1ff0f@0c6d.org",
+      "uid": "64443d64-0d8f-454e-aae8-0860d314cdeb@6444.org",
       "title": "CM: Corporate Finance",
       "date": "2027-03-15",
       "start": "13:30",
@@ -2366,7 +2366,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "a414e4d3-9c46-4d3b-985e-20176f38f5b4@a414.org",
+      "uid": "d1f6efe7-6bc5-407d-aa49-1bb11b7640a1@d1f6.org",
       "title": "CM: Défis et enjeux environnementaux",
       "date": "2027-03-16",
       "start": "17:15",
@@ -2378,7 +2378,7 @@
       "teacher": "Frison Christine"
     },
     {
-      "uid": "8c3de8aa-3ac8-483e-924d-adc76c4b0222@8c3d.org",
+      "uid": "0f3fe221-ff6b-402b-8744-30b393d91088@0f3f.org",
       "title": "CM: Economie industrielle",
       "date": "2027-03-17",
       "start": "10:45",
@@ -2390,7 +2390,7 @@
       "teacher": "Grandjean Gilles"
     },
     {
-      "uid": "210bff58-3678-479c-a7c3-0026e72aa190@210b.org",
+      "uid": "68156ab8-b451-4043-9c32-15a781d9ae20@6815.org",
       "title": "CM: Economie industrielle",
       "date": "2027-03-17",
       "start": "13:30",
@@ -2402,7 +2402,7 @@
       "teacher": "Grandjean Gilles"
     },
     {
-      "uid": "5d14098b-0acd-4ef8-b2b9-65527e26570c@5d14.org",
+      "uid": "d03099ad-44a7-4738-8870-44f96d29c976@d030.org",
       "title": "CM: Simulation de gestion - jeu d'entreprise",
       "date": "2027-03-17",
       "start": "15:45",
@@ -2414,7 +2414,7 @@
       "teacher": "Girard Alexandre"
     },
     {
-      "uid": "dcccf8e7-e7fe-4456-94ce-a31f684b602f@dccc.org",
+      "uid": "8c69032a-8c2b-4ef0-9757-2940837be77d@8c69.org",
       "title": "CM: Corporate Finance",
       "date": "2027-03-19",
       "start": "10:45",
@@ -2426,7 +2426,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "476ccb91-b742-472b-b1c2-bc84e6b5e586@476c.org",
+      "uid": "cb9eee21-a507-424a-9cb4-f65131b38a66@cb9e.org",
       "title": "CM: ICT Management",
       "date": "2027-03-19",
       "start": "13:30",
@@ -2438,7 +2438,7 @@
       "teacher": ""
     },
     {
-      "uid": "f12506c7-4fe3-4d5d-999b-1944377aa634@f125.org",
+      "uid": "4781a61a-7d33-4fca-8caf-84bed4a5f07c@4781.org",
       "title": "CM: Simulation de gestion - jeu d'entreprise",
       "date": "2027-03-22",
       "start": "08:30",
@@ -2450,7 +2450,7 @@
       "teacher": "Girard Alexandre"
     },
     {
-      "uid": "2047714c-b572-4e32-9e9d-16eb34b7816b@2047.org",
+      "uid": "0d574df3-dfe1-48cb-aa86-7abd3a9cdcd6@0d57.org",
       "title": "CM: Corporate Finance",
       "date": "2027-03-22",
       "start": "13:30",
@@ -2462,7 +2462,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "2e22c2bb-02fb-4f9f-b013-430b875105f2@2e22.org",
+      "uid": "aeb72dff-a9a4-47bc-a690-6a3900903717@aeb7.org",
       "title": "CM: ICT Management",
       "date": "2027-03-23",
       "start": "10:30",
@@ -2474,7 +2474,7 @@
       "teacher": ""
     },
     {
-      "uid": "d97829ec-92ae-414f-ab4f-0eb80511f9a0@d978.org",
+      "uid": "feecec12-a6b2-40bb-8c2d-7c91a495b184@feec.org",
       "title": "CM: ICT Management",
       "date": "2027-03-23",
       "start": "13:30",
@@ -2486,7 +2486,7 @@
       "teacher": ""
     },
     {
-      "uid": "98f28b63-4c0b-4bfa-8f5b-0e7def1abdb4@98f2.org",
+      "uid": "3a800c4d-1c5a-44e7-8c9a-a2855bae0470@3a80.org",
       "title": "CM: Défis et enjeux environnementaux",
       "date": "2027-03-23",
       "start": "17:15",
@@ -2498,7 +2498,7 @@
       "teacher": "Frison Christine"
     },
     {
-      "uid": "b1de84d3-68af-43d0-b9a5-d7353a1fa4de@b1de.org",
+      "uid": "a5ce4651-fba0-4169-9576-a6dded1ab0f7@a5ce.org",
       "title": "CM: Economie industrielle",
       "date": "2027-03-24",
       "start": "10:45",
@@ -2510,7 +2510,7 @@
       "teacher": "Grandjean Gilles"
     },
     {
-      "uid": "e3625e52-3fff-496d-a9e8-e6abcd80692a@e362.org",
+      "uid": "3d765e3b-7abb-4ec8-9b69-4806096a0cd7@3d76.org",
       "title": "CM: Economie industrielle",
       "date": "2027-03-24",
       "start": "13:30",
@@ -2522,7 +2522,7 @@
       "teacher": "Grandjean Gilles"
     },
     {
-      "uid": "1de62de3-ab1b-4e13-8001-0cb8eae98a08@1de6.org",
+      "uid": "6ee0ef99-d456-4a7b-b086-8823d0ca3c22@6ee0.org",
       "title": "CM: Simulation de gestion - jeu d'entreprise",
       "date": "2027-03-24",
       "start": "15:45",
@@ -2534,7 +2534,7 @@
       "teacher": "Girard Alexandre"
     },
     {
-      "uid": "eed6ea22-dcdc-4a17-bad9-b16b98a9c5f1@eed6.org",
+      "uid": "bb5e349c-af56-42c5-8ae3-4a48f4207118@bb5e.org",
       "title": "CM: ICT Management",
       "date": "2027-03-26",
       "start": "10:30",
@@ -2546,7 +2546,7 @@
       "teacher": ""
     },
     {
-      "uid": "07d667c7-45e0-46cb-9688-69171c52ba57@07d6.org",
+      "uid": "53bdb6c0-a9e1-42e2-a672-7b7cfee1f707@53bd.org",
       "title": "CM: Corporate Finance",
       "date": "2027-03-26",
       "start": "10:45",
@@ -2558,7 +2558,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "9656d58e-5479-4780-860f-91387ec7455d@9656.org",
+      "uid": "e2b46844-91e8-419d-8ab9-89b32dcb5f92@e2b4.org",
       "title": "CM: Défis et enjeux environnementaux",
       "date": "2027-03-30",
       "start": "17:15",
@@ -2570,7 +2570,7 @@
       "teacher": "Frison Christine"
     },
     {
-      "uid": "31201e05-117a-4193-97b0-48029b3abb21@3120.org",
+      "uid": "e61a2a79-1d7b-4e75-b1e7-9e13eb63926f@e61a.org",
       "title": "CM: Economie industrielle",
       "date": "2027-03-31",
       "start": "10:45",
@@ -2582,7 +2582,7 @@
       "teacher": "Grandjean Gilles"
     },
     {
-      "uid": "b4d8cc94-4506-4171-acfd-490ed0625e42@b4d8.org",
+      "uid": "46937f42-5d4e-4218-99dd-15a37d44b41b@4693.org",
       "title": "CM: Economie industrielle",
       "date": "2027-03-31",
       "start": "13:30",
@@ -2594,7 +2594,7 @@
       "teacher": "Grandjean Gilles"
     },
     {
-      "uid": "261e49b2-bb4d-4ba4-8cc0-34b95b6262f0@261e.org",
+      "uid": "e5eb602a-57e4-4be3-b76f-61c8a0dcb5e2@e5eb.org",
       "title": "CM: Simulation de gestion - jeu d'entreprise",
       "date": "2027-03-31",
       "start": "15:45",
@@ -2606,7 +2606,7 @@
       "teacher": "Girard Alexandre"
     },
     {
-      "uid": "edcb690d-a263-415b-bb5b-24a331ee9ab9@edcb.org",
+      "uid": "18452672-39ee-4531-99a3-2ef62d4137c2@1845.org",
       "title": "CM: ICT Management",
       "date": "2027-04-02",
       "start": "13:30",
@@ -2618,7 +2618,7 @@
       "teacher": ""
     },
     {
-      "uid": "d1d91bc2-917a-4885-a842-5b2b98ec626a@d1d9.org",
+      "uid": "b339cf2b-29c9-482d-bd1e-ea6a4a38cb6a@b339.org",
       "title": "CM: Simulation de gestion - jeu d'entreprise",
       "date": "2027-04-05",
       "start": "08:30",
@@ -2630,7 +2630,7 @@
       "teacher": "Girard Alexandre"
     },
     {
-      "uid": "8a4498bc-37ae-4795-8553-70d85e5f45e9@8a44.org",
+      "uid": "bafcf663-8f25-4581-a422-f284c552dc2c@bafc.org",
       "title": "CM: ICT Management",
       "date": "2027-04-06",
       "start": "10:30",
@@ -2642,7 +2642,7 @@
       "teacher": ""
     },
     {
-      "uid": "62f58b14-00ce-40b0-8ec2-f94df11b0921@62f5.org",
+      "uid": "1f7a6b8a-e485-451d-8bf0-988b165799ba@1f7a.org",
       "title": "CM: ICT Management",
       "date": "2027-04-06",
       "start": "13:30",
@@ -2654,7 +2654,7 @@
       "teacher": ""
     },
     {
-      "uid": "358c832b-4f43-4cfa-ad3b-260c6e83e077@358c.org",
+      "uid": "1b6125ca-41b4-4a14-8158-8c0b5e3ec94e@1b61.org",
       "title": "CM: Défis et enjeux environnementaux",
       "date": "2027-04-06",
       "start": "17:15",
@@ -2666,7 +2666,7 @@
       "teacher": "Frison Christine"
     },
     {
-      "uid": "99e6fcc9-b37b-4252-84ed-7c460fd49965@99e6.org",
+      "uid": "3b84d936-d45d-4f10-b8bf-dff7188834c5@3b84.org",
       "title": "CM: Economie industrielle",
       "date": "2027-04-07",
       "start": "10:45",
@@ -2678,7 +2678,7 @@
       "teacher": "Grandjean Gilles"
     },
     {
-      "uid": "e20bdd52-bc8c-4f84-aa4c-0d6fccfcb5a3@e20b.org",
+      "uid": "9f0a2655-f9e3-4e51-94c1-380d0072fe25@9f0a.org",
       "title": "CM: Economie industrielle",
       "date": "2027-04-07",
       "start": "13:30",
@@ -2690,7 +2690,7 @@
       "teacher": "Grandjean Gilles"
     },
     {
-      "uid": "c1302f3b-f53e-4bd7-b397-60ae40055d0c@c130.org",
+      "uid": "b9162101-0dd1-42e2-ab7e-c08d41cd27eb@b916.org",
       "title": "CM: Simulation de gestion - jeu d'entreprise",
       "date": "2027-04-07",
       "start": "15:45",
@@ -2702,7 +2702,7 @@
       "teacher": "Girard Alexandre"
     },
     {
-      "uid": "8e534ecd-5d5f-4254-83b4-f6fda1c0196b@8e53.org",
+      "uid": "13d53b57-f3a8-40d2-bf77-58080a54ef31@13d5.org",
       "title": "CM: ICT Management",
       "date": "2027-04-09",
       "start": "10:30",
@@ -2714,7 +2714,7 @@
       "teacher": ""
     },
     {
-      "uid": "33b4dab1-5b20-41fd-9e44-af1eae898758@33b4.org",
+      "uid": "5dae0370-8d3c-4683-982d-96106c81844f@5dae.org",
       "title": "CM: Simulation de gestion - jeu d'entreprise",
       "date": "2027-04-12",
       "start": "08:30",
@@ -2726,7 +2726,7 @@
       "teacher": "Girard Alexandre"
     },
     {
-      "uid": "5ba009f6-463c-4567-9eb5-02ad1d102f8c@5ba0.org",
+      "uid": "d5f8cec3-56d2-4f03-b2b7-7c84d30c8103@d5f8.org",
       "title": "CM: Corporate Finance",
       "date": "2027-04-12",
       "start": "13:30",
@@ -2738,7 +2738,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "dc9162ea-376a-4ebd-beaf-7b91542dc4f9@dc91.org",
+      "uid": "3ab61613-c2a3-4e10-9269-54e16971cc44@3ab6.org",
       "title": "CM: Défis et enjeux environnementaux",
       "date": "2027-04-13",
       "start": "17:15",
@@ -2750,7 +2750,7 @@
       "teacher": "Frison Christine"
     },
     {
-      "uid": "37a58a93-024a-4554-926d-3b6aa36fdc57@37a5.org",
+      "uid": "56e214dc-e47f-46da-964f-8a28c8a6633c@56e2.org",
       "title": "CM: Economie industrielle",
       "date": "2027-04-14",
       "start": "10:45",
@@ -2762,7 +2762,7 @@
       "teacher": "Grandjean Gilles"
     },
     {
-      "uid": "cb00bc8b-a4e5-436c-9abd-f11553742b1e@cb00.org",
+      "uid": "bd6d9d66-ec3b-4917-b97a-93a2f32a1b25@bd6d.org",
       "title": "CM: Economie industrielle",
       "date": "2027-04-14",
       "start": "13:30",
@@ -2774,7 +2774,7 @@
       "teacher": "Grandjean Gilles"
     },
     {
-      "uid": "d4afa590-ee4e-4b11-ab0b-323284ee4ba2@d4af.org",
+      "uid": "d88d5db7-1755-4657-8798-048ac016a7f8@d88d.org",
       "title": "CM: Simulation de gestion - jeu d'entreprise",
       "date": "2027-04-14",
       "start": "15:45",
@@ -2786,7 +2786,7 @@
       "teacher": "Girard Alexandre"
     },
     {
-      "uid": "9f6b7fb1-99a1-46ef-a037-f04ba31b5e91@9f6b.org",
+      "uid": "a37fdc93-1f37-4795-a6f6-dc0e53bdbd0b@a37f.org",
       "title": "CM: Corporate Finance",
       "date": "2027-04-16",
       "start": "10:45",
@@ -2798,7 +2798,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "6da2a1b3-413b-4ac6-a816-08412cda3b4e@6da2.org",
+      "uid": "860925af-e0d1-4259-9545-15c64cb20e4d@8609.org",
       "title": "CM: ICT Management",
       "date": "2027-04-16",
       "start": "13:30",
@@ -2810,7 +2810,7 @@
       "teacher": ""
     },
     {
-      "uid": "d65342bd-63d7-46c9-9f44-ea515c065781@d653.org",
+      "uid": "f4e4ec32-9d70-4c44-b1b1-c016bb401f62@f4e4.org",
       "title": "CM: ICT Management",
       "date": "2027-04-20",
       "start": "10:30",
@@ -2822,7 +2822,7 @@
       "teacher": ""
     },
     {
-      "uid": "d2f5ebf7-f971-47b3-a701-8bc2b222d083@d2f5.org",
+      "uid": "63c98696-c144-40f3-92da-c0a71834929d@63c9.org",
       "title": "CM: ICT Management",
       "date": "2027-04-20",
       "start": "13:30",
@@ -2834,7 +2834,7 @@
       "teacher": ""
     },
     {
-      "uid": "305a062f-ec96-4e4f-8d46-b30e6562fdb4@305a.org",
+      "uid": "49bfb06a-7523-4b40-b721-3a587e270ec3@49bf.org",
       "title": "CM: ICT Management",
       "date": "2027-04-23",
       "start": "10:30",
@@ -2846,7 +2846,7 @@
       "teacher": ""
     },
     {
-      "uid": "9b9cf783-db1c-4489-989c-28550ac1c01f@9b9c.org",
+      "uid": "eb39486b-8bdc-4231-a896-a2089190003f@eb39.org",
       "title": "CM: ICT Management",
       "date": "2027-04-30",
       "start": "13:30",
@@ -2858,7 +2858,7 @@
       "teacher": ""
     },
     {
-      "uid": "60755b3c-4d22-4395-a701-63a3570a096d@6075.org",
+      "uid": "cfd876bb-86fa-4474-9543-eb81bc251d41@cfd8.org",
       "title": "CM: Simulation de gestion - jeu d'entreprise",
       "date": "2027-05-03",
       "start": "08:30",
@@ -2870,7 +2870,7 @@
       "teacher": "Girard Alexandre"
     },
     {
-      "uid": "4d89325c-d320-402f-a3c1-25445015519d@4d89.org",
+      "uid": "9c7fc768-ca32-4cda-bd78-72d6a4ccc45d@9c7f.org",
       "title": "CM: Corporate Finance",
       "date": "2027-05-03",
       "start": "13:30",
@@ -2882,7 +2882,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "24f853be-fd0d-4078-b06a-78cc96b7d06e@24f8.org",
+      "uid": "05b19d91-25b5-489d-9084-47e58681f952@05b1.org",
       "title": "CM: ICT Management",
       "date": "2027-05-04",
       "start": "10:30",
@@ -2894,7 +2894,7 @@
       "teacher": ""
     },
     {
-      "uid": "4602129b-d8b6-490a-a1dd-36bcb8109c61@4602.org",
+      "uid": "cc95abea-4e1e-4ea5-8624-4a7b2f1482c2@cc95.org",
       "title": "CM: ICT Management",
       "date": "2027-05-04",
       "start": "13:30",
@@ -2906,7 +2906,7 @@
       "teacher": ""
     },
     {
-      "uid": "7d4949cd-4b47-4c18-8790-b863123b34ff@7d49.org",
+      "uid": "85747e91-1ebb-470a-a00b-caca069767e8@8574.org",
       "title": "CM: Défis et enjeux environnementaux",
       "date": "2027-05-04",
       "start": "17:15",
@@ -2918,7 +2918,7 @@
       "teacher": "Frison Christine"
     },
     {
-      "uid": "b73fbb3c-1742-4b3f-b69b-25fd1b8825aa@b73f.org",
+      "uid": "d5d68942-6cfd-4498-9814-3cf28660471f@d5d6.org",
       "title": "CM: Economie industrielle",
       "date": "2027-05-05",
       "start": "10:45",
@@ -2930,7 +2930,7 @@
       "teacher": "Grandjean Gilles"
     },
     {
-      "uid": "fd7f843f-427e-4017-b1c3-2e42cf1218d5@fd7f.org",
+      "uid": "1e0a62f8-d4dd-4d40-98d5-9c8e4f560365@1e0a.org",
       "title": "CM: Economie industrielle",
       "date": "2027-05-05",
       "start": "13:30",
@@ -2942,7 +2942,7 @@
       "teacher": "Grandjean Gilles"
     },
     {
-      "uid": "e07b4b04-e01b-4753-96a5-1819fc896612@e07b.org",
+      "uid": "24c7e7aa-23a3-41fc-8116-87c251e58333@24c7.org",
       "title": "CM: Simulation de gestion - jeu d'entreprise",
       "date": "2027-05-05",
       "start": "15:45",
@@ -2954,7 +2954,7 @@
       "teacher": "Girard Alexandre"
     },
     {
-      "uid": "b1bc5f09-cea0-4341-99a9-b0ef179b13e1@b1bc.org",
+      "uid": "af38159d-1f59-4520-afae-2f00484884ed@af38.org",
       "title": "CM: ICT Management",
       "date": "2027-05-07",
       "start": "10:30",
@@ -2966,7 +2966,7 @@
       "teacher": ""
     },
     {
-      "uid": "dd9b40eb-fcc4-4aa7-b6d0-5bb1f5ba6ac4@dd9b.org",
+      "uid": "1dce5651-057a-49d8-a628-f687358e48f6@1dce.org",
       "title": "CM: Corporate Finance",
       "date": "2027-05-07",
       "start": "10:45",
@@ -2978,7 +2978,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "ae08f941-4b6c-47c3-864a-9210079eb1ed@ae08.org",
+      "uid": "4747bc34-6003-4a49-8aff-f89c1e458a30@4747.org",
       "title": "CM: Simulation de gestion - jeu d'entreprise",
       "date": "2027-05-10",
       "start": "08:30",
@@ -2990,7 +2990,7 @@
       "teacher": "Girard Alexandre"
     },
     {
-      "uid": "8670421f-c8cc-4028-a3c5-c293f1f1bded@8670.org",
+      "uid": "a191195e-0e39-4235-bde0-c3a75d697091@a191.org",
       "title": "CM: Corporate Finance",
       "date": "2027-05-10",
       "start": "13:30",
@@ -3002,7 +3002,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "388cfeb3-6c7c-45d7-886f-de8d1fed8d7c@388c.org",
+      "uid": "fa538956-2ae9-4de1-a812-0399f25648e8@fa53.org",
       "title": "CM: Défis et enjeux environnementaux",
       "date": "2027-05-11",
       "start": "17:15",
@@ -3014,7 +3014,7 @@
       "teacher": "Frison Christine"
     },
     {
-      "uid": "af8675f4-9636-4e73-b8ba-d87e921298a9@af86.org",
+      "uid": "b4d298d4-8a07-411b-b7a7-2366ac4ef204@b4d2.org",
       "title": "CM: Economie industrielle",
       "date": "2027-05-12",
       "start": "10:45",
@@ -3026,7 +3026,7 @@
       "teacher": "Grandjean Gilles"
     },
     {
-      "uid": "f5089ca2-e19b-4139-bbd3-e4dffb685a9c@f508.org",
+      "uid": "160f0d92-64e2-4257-8076-1547e9c7a484@160f.org",
       "title": "CM: Economie industrielle",
       "date": "2027-05-12",
       "start": "13:30",
@@ -3038,7 +3038,7 @@
       "teacher": "Grandjean Gilles"
     },
     {
-      "uid": "2c61caa0-4299-47ad-8348-4aef5cc99baf@2c61.org",
+      "uid": "3da93eb6-fc3b-470c-b19f-1b204b7caa8b@3da9.org",
       "title": "CM: Simulation de gestion - jeu d'entreprise",
       "date": "2027-05-12",
       "start": "15:45",
@@ -3050,7 +3050,7 @@
       "teacher": "Girard Alexandre"
     },
     {
-      "uid": "abd1b7ea-a420-40fb-95e0-20d0de8418dc@abd1.org",
+      "uid": "5c34f1cc-4438-4ab1-bfb5-0a44ba87ce89@5c34.org",
       "title": "CM: Corporate Finance",
       "date": "2027-05-14",
       "start": "10:45",
@@ -3062,7 +3062,7 @@
       "teacher": "Claes Anouk"
     },
     {
-      "uid": "1c147ff2-cb8b-4bae-ac04-b4e0b1b9a572@1c14.org",
+      "uid": "3c8af30b-145c-4d75-bbbd-cf4a6c864319@3c8a.org",
       "title": "CM: ICT Management",
       "date": "2027-05-14",
       "start": "13:30",
@@ -3074,7 +3074,7 @@
       "teacher": ""
     },
     {
-      "uid": "2bb129da-b596-4a3c-bf07-2df0c1bc3302@2bb1.org",
+      "uid": "d83f6892-ff15-4cc9-8d69-ed8cf929ae95@d83f.org",
       "title": "CM: ICT Management",
       "date": "2027-05-18",
       "start": "10:30",
@@ -3086,7 +3086,7 @@
       "teacher": ""
     },
     {
-      "uid": "0ed6bf95-b762-4df6-a236-f4bc25f18112@0ed6.org",
+      "uid": "eb439da4-0814-4a94-ab55-00449e602e37@eb43.org",
       "title": "CM: ICT Management",
       "date": "2027-05-18",
       "start": "13:30",
@@ -3098,7 +3098,7 @@
       "teacher": ""
     },
     {
-      "uid": "286ca0ac-9cab-4c1b-a3ef-73114576d695@286c.org",
+      "uid": "67268884-b091-42cb-9dd6-7a0a6e3bdcb1@6726.org",
       "title": "CM: ICT Management",
       "date": "2027-05-21",
       "start": "10:30",
